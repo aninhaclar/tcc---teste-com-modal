@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEAjuda Login</title>
+  <link rel="stylesheet" href="../CSS/page03.css">
+  <link rel="stylesheet" href="../CSS/modal.css">
+  <script src="../JS/login.js" defer></script>
+  <script src="../JS/modal.js" defer></script>
+</head>
+<body>
+  <div class="login-container">
+    <img src="../IMG/logoTEA.png" alt="Logo" class="logo">
+    <h2>TEAjuda</h2>
+
+    <div class="input-group">
+      <img src="../IMG/page03/usuario.png" alt="Usuário">
+      <input type="email" placeholder="Digite seu email">
+    </div>
+
+    <div class="input-group">
+      <img src="../IMG/page03/senha.png" alt="Senha">
+      <input type="password" placeholder="Digite sua senha">
+    </div>
+
+    <a href="#" class="forgot">esqueceu a senha?</a>
+
+    <button class="login-btn">ENTRAR</button>
+
+    <div class="signup">
+      Não possui conta? <a href="../HTML/page04.html">Cadastre-se</a>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="close-modal">&times;</button>
+      <img src="../IMG/logoTEA.png" alt="Ícone Usuário" class="icon" />
+      <h2>Esqueceu a senha?</h2>
+      <form>
+        <label for="email" class="email-label">
+          <img src="../IMG/page04/email.png" alt="">
+          <input type="email" id="email" placeholder="Digite seu email..." required />
+        </label>
+        <p class="info-text">
+          Enviaremos um e-mail com as instruções <br />
+          de como redefinir senha
+        </p>
+        <button type="submit" class="btn-submit">Enviar</button>
+        <a href="../HTML/Modal/modalverificacao.html">Faça Login</a>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
